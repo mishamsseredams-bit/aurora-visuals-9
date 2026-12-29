@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.aurora.visuals.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["HeldItemMixin", "SkyMixin", "TimeMixin", "HudMixin", "WaterMixin", "AspectMixin", "FogMixin", "InventoryMixin", "SessionAccessor", "BackgroundMixin"],
+  "injectors": { "defaultRequire": 0 }
+}

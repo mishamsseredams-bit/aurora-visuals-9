@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "aurora",
+  "version": "3.4.0",
+  "name": "Aurora Visuals",
+  "description": "Клиентские визуалы: HUD, эффекты ударов, анимации, небо, мечи",
+  "environment": "client",
+  "entrypoints": { "client": ["com.aurora.visuals.Aurora"] },
+  "mixins": ["aurora.mixins.json"],
+  "depends": { "minecraft": "1.21.4", "fabricloader": ">=0.16.10", "fabric-api": "*", "java": ">=21" }
+}
